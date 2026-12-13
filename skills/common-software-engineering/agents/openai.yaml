@@ -1,0 +1,4 @@
+interface:
+  display_name: "通用软件工程规范"
+  short_description: "按改动风险落实需求、架构、质量验收与发布规范，保留可复现证据"
+  default_prompt: "使用 $common-software-engineering，按项目现状和本次改动风险完成需求、实现与验证，并报告实际证据。"
